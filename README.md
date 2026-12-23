@@ -14,4 +14,4 @@
 </p>
 
 <p align="center">
-$\color{#dad5c2}{☆}$ <a href="https://authorsprotagonist.atabook.org//">ata-book</a> $\color{#dad5c2}{✮}$ <a href="https://authorsprotagonist.straw.page//">Strawpage</a>  $\color{#ee50ff}{☆}$ <a href="https://rentry.co/authorsprotagonist">Rentry</a>  $\color{#dad5c2}{✮}$
+$\color{#dad5c2}{☆}$ <a href="https://authorsprotagonist.atabook.org//">ata-book</a> $\color{#dad5c2}{✮}$ <a href="https://authorsprotagonist.straw.page//">Strawpage</a>  $\color{#dad5c2}{☆}$ <a href="https://rentry.co/authorsprotagonist">Rentry</a>  $\color{#dad5c2}{✮}$
